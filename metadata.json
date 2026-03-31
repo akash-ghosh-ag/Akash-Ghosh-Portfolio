@@ -1,0 +1,7 @@
+{
+  "name": "Akash Ghosh - Professional Nurse Portfolio",
+  "description": "A professional and modern portfolio dashboard for Akash Ghosh, a healthcare professional based in Bangalore, featuring clinical glassmorphism and integrated social links.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
